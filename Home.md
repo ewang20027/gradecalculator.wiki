@@ -1,0 +1,1 @@
+Welcome to the GradeCalculator wiki page. Here, you will learn more about how to use the GradeCalculator application. 
