@@ -1,0 +1,3 @@
+First, you must use a Windows computer. Since the output file is an EXE file, Mac users are unable to run the program (unless you have Windows dual-booted). 
+
+The application was built using the .NET framework. You must have at least version 4.7.2 to execute this program. You may install the .NET framework [here](https://dotnet.microsoft.com/download/dotnet-framework/net472). Be sure to install the Runtime version, not the developer version.
